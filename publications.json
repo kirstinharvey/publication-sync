@@ -1,0 +1,67 @@
+{
+  "lastCheckedAt": "2026-11-30T19:46:09.845Z",
+  "sources": {
+    "mesologue:notes": {
+      "status": "ok",
+      "lastSuccess": "2026-11-30T19:46:09.506Z",
+      "count": 2
+    },
+    "mesologue:essays": {
+      "status": "ok",
+      "lastSuccess": "2026-11-30T19:46:09.555Z",
+      "count": 0
+    },
+    "cultureintelligencelab:notes": {
+      "status": "ok",
+      "lastSuccess": "2026-11-30T19:46:09.702Z",
+      "count": 2
+    },
+    "cultureintelligencelab:essays": {
+      "status": "ok",
+      "lastSuccess": "2026-11-30T19:46:09.845Z",
+      "count": 0
+    }
+  },
+  "items": [
+    {
+      "id": "https://substack.com/@cultureintelligencelab/note/c-400659927",
+      "publicationKey": "cultureintelligencelab",
+      "publication": "Culture Intelligence Lab",
+      "type": "Note",
+      "date": "2026-11-30T18:26:34.218Z",
+      "title": "What happens when people and performance are treated as separate priorities?",
+      "excerpt": "Organizations often establish detailed strategies for growth, productivity, revenue, and operational efficiency. Yet the same level of intentionality is not always extended to the workplace experiences of the people...",
+      "url": "https://substack.com/@cultureintelligencelab/note/c-400659927"
+    },
+    {
+      "id": "https://substack.com/@mesologue/note/c-400556519",
+      "publicationKey": "mesologue",
+      "publication": "Mesologue",
+      "type": "Note",
+      "date": "2026-11-30T16:25:18.728Z",
+      "title": "Hi, I'm a glass-half-empty person in recovery!",
+      "excerpt": "For a long time, I viewed expecting the worst as a form of self-protection. I figured that if I lowered my expectations, I could lessen the blow of disappointment. And while that may have worked to some extent, I didn't...",
+      "url": "https://substack.com/@mesologue/note/c-400556519"
+    },
+    {
+      "id": "https://substack.com/@cultureintelligencelab/note/c-395009188",
+      "publicationKey": "cultureintelligencelab",
+      "publication": "Culture Intelligence Lab",
+      "type": "Note",
+      "date": "2026-11-23T17:15:58.553Z",
+      "title": "Beyond Generations: What Shapes How People Experience Work?",
+      "excerpt": "A worker's generation is easy to identify. What shapes their experience of work is far more complex. Discussions about generational differences often focus on employees' attitudes, expectations, and workplace behaviors....",
+      "url": "https://substack.com/@cultureintelligencelab/note/c-395009188"
+    },
+    {
+      "id": "https://substack.com/@mesologue/note/c-391575093",
+      "publicationKey": "mesologue",
+      "publication": "Mesologue",
+      "type": "Note",
+      "date": "2026-11-19T14:21:25.599Z",
+      "title": "Do We Ever Really Know Ourselves?",
+      "excerpt": "Have you ever looked at old pictures of yourself and thought, Who is this person? Why did I think that outfit was cute? And the duck lips? Really? Sometimes, the person staring back at us feels like a complete stranger....",
+      "url": "https://substack.com/@mesologue/note/c-391575093"
+    }
+  ]
+}
