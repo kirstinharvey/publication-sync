@@ -1,25 +1,29 @@
 {
-  "lastCheckedAt": "2026-12-11T12:34:13.646Z",
+  "lastCheckedAt": "2026-12-12T12:15:44.810Z",
   "sources": {
     "mesologue:notes": {
-      "status": "ok",
+      "status": "failed",
       "lastSuccess": "2026-12-11T12:34:13.105Z",
-      "count": 2
+      "count": 2,
+      "lastError": "403 https://substack.com/api/v1/reader/feed/profile/557020721"
     },
     "mesologue:essays": {
-      "status": "ok",
+      "status": "failed",
       "lastSuccess": "2026-12-11T12:34:13.276Z",
-      "count": 1
+      "count": 1,
+      "lastError": "403 https://mesologue.substack.com/feed"
     },
     "cultureintelligencelab:notes": {
-      "status": "ok",
+      "status": "failed",
       "lastSuccess": "2026-12-11T12:34:13.480Z",
-      "count": 2
+      "count": 2,
+      "lastError": "403 https://substack.com/api/v1/reader/feed/profile/570852916"
     },
     "cultureintelligencelab:essays": {
-      "status": "ok",
+      "status": "failed",
       "lastSuccess": "2026-12-11T12:34:13.646Z",
-      "count": 0
+      "count": 0,
+      "lastError": "403 https://cultureintelligencelab.substack.com/feed"
     }
   },
   "items": [
