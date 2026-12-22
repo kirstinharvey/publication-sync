@@ -1,32 +1,38 @@
 {
-  "lastCheckedAt": "2026-12-21T11:51:40.028Z",
+  "lastCheckedAt": "2026-12-22T11:50:07.723Z",
   "sources": {
     "mesologue:notes": {
-      "status": "failed",
-      "lastSuccess": "2026-12-17T11:45:21.911Z",
-      "count": 2,
-      "lastError": "403 https://substack.com/api/v1/reader/feed/profile/557020721"
+      "status": "ok",
+      "lastSuccess": "2026-12-22T11:50:07.243Z",
+      "count": 3
     },
     "mesologue:essays": {
-      "status": "failed",
-      "lastSuccess": "2026-12-17T11:45:22.088Z",
-      "count": 1,
-      "lastError": "403 https://mesologue.substack.com/feed"
+      "status": "ok",
+      "lastSuccess": "2026-12-22T11:50:07.444Z",
+      "count": 1
     },
     "cultureintelligencelab:notes": {
-      "status": "failed",
-      "lastSuccess": "2026-12-17T11:45:22.269Z",
-      "count": 2,
-      "lastError": "403 https://substack.com/api/v1/reader/feed/profile/570852916"
+      "status": "ok",
+      "lastSuccess": "2026-12-22T11:50:07.604Z",
+      "count": 2
     },
     "cultureintelligencelab:essays": {
-      "status": "failed",
-      "lastSuccess": "2026-12-17T11:45:22.442Z",
-      "count": 0,
-      "lastError": "403 https://cultureintelligencelab.substack.com/feed"
+      "status": "ok",
+      "lastSuccess": "2026-12-22T11:50:07.723Z",
+      "count": 0
     }
   },
   "items": [
+    {
+      "id": "https://substack.com/@mesologue/note/c-416164986",
+      "publicationKey": "mesologue",
+      "publication": "Mesologue",
+      "type": "Note",
+      "date": "2026-12-18T16:36:52.310Z",
+      "title": "As you plan for 2027, remember to plan for joy, too.",
+      "excerpt": "As we approach the final weeks of 2026, organizations are strategizing, professionals are setting career goals, and many of us are making New Year’s resolutions. I’m an advocate for planning ahead, but I’m also an...",
+      "url": "https://substack.com/@mesologue/note/c-416164986"
+    },
     {
       "id": "https://mesologue.substack.com/p/if-nobody-knew-would-you-still-want",
       "publicationKey": "mesologue",
